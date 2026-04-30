@@ -1,0 +1,8 @@
+name: CI Pipeline
+on: [push]
+jobs:
+ test:
+  runs-on: ubuntu-latest
+  steps:
+  - run: echo "Running tests";
+  - run: echo "Validating system";
